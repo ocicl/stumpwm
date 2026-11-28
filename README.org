@@ -4,7 +4,7 @@ The Stump Window Manager
 
 |---------+--------------------------------------------|
 | source  | git:https://github.com/stumpwm/stumpwm.git |
-| commit  | 9ea62e2                                    |
+| commit  | fc0632e                                    |
 | systems | stumpwm                                    |
 |---------+--------------------------------------------|
  
